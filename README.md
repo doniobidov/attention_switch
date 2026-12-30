@@ -78,3 +78,17 @@ For all training and evaluation options:
 python trainAttentionSwitch.py --help
 python testAttentionSwitch.py --help
 ```
+
+## Citation
+
+If you find our work useful, please consider citing our paper:
+
+```bibtex
+@inproceedings{obidov2027attentionswitch,
+  title={AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling},
+  author={Obidov, Doniyorkhon and Yu, Honggang and Guo, Xiaolong and Yang, Kaichen},
+  booktitle={International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=WgZZq3Huqc}
+}
+```
