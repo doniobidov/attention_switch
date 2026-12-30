@@ -1,6 +1,6 @@
 # AttentionSwitch
 
-Official repository for the ICLR 2027 accepted paper, **AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling**. [Paper](https://openreview.net/forum?id=WgZZq3Huqc)
+Official repository for the ICLR 2027 accepted paper, [**AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling**.](https://openreview.net/forum?id=WgZZq3Huqc)
 
 ## Installation
 
