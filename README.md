@@ -1,10 +1,6 @@
 # AttentionSwitch
 
-Official repository for the ICLR 2027 accepted paper, **AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling**.
-
-[Paper (OpenReview)](https://openreview.net/forum?id=WgZZq3Huqc)
-
-AttentionSwitch learns a sparse subset of attention heads and query-conditioned scaling functions while keeping the base LLM frozen. Training consists of scaling initialization, joint head selection and scaling optimization, and refinement with the selected heads fixed. At inference time, scaling is applied only to prompt-token positions.
+Official repository for the ICLR 2027 accepted paper, **AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling**. [Paper](https://openreview.net/forum?id=WgZZq3Huqc)
 
 ## Installation
 
@@ -22,7 +18,7 @@ Hugging Face authentication may be required for gated models.
 python trainAttentionSwitch.py --model llama8b --train-size 120 --heads 20%
 ```
 
-This example uses 120 training samples and selects 20% of eligible attention heads. By default, `--train-size all` uses the entire training set and `--heads 20%` sets the head budget. Finite training sets are sampled across attack categories and split between harmful and clean examples.
+This example uses 120 training samples and selects 20% of attention heads. By default, `--train-size all` uses the entire training set and `--heads 20%` sets the head budget.
 
 Supported model keys:
 
